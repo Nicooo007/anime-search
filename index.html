@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Anime Search App</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1> Anime Finder</h1>
+
+    <div class="search-controls">
+      <input type="text" id="searchInput" placeholder="Search anime by name...">
+
+      <select id="typeSelect">
+        <option value="">All Types</option>
+        <option value="tv">TV</option>
+        <option value="movie">Movie</option>
+        <option value="ova">OVA</option>
+        <option value="special">Special</option>
+      </select>
+
+      <select id="limitSelect">
+        <option value="4">4 results</option>
+        <option value="8">8 results</option>
+        <option value="12">12 results</option>
+      </select>
+
+      <button id="searchBtn">Search</button>
+    </div>
+
+    <div id="status" class="status"></div>
+    <div id="results" class="results"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
